@@ -25,7 +25,6 @@
 | **KBO 원정 응원 플래너** | 경기 하나를 고르면 티켓·교통·맛집·숙소·관광을 Gemini Tool Calling 챗봇이 한 번에 구성 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase12) |
 | **AJIN Compliance** 🏆 | 직원 649명의 6개 업무를 한 화면에서 처리하는 온프레미스 제조 AI 통합 콘솔 | 팀장 (Backend·LLM Router·Infra) | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/04_AJIN) · [데모](https://ajin-ai-assistant-frontend.vercel.app/showcase) |
 | **직장인 점심 추천 AI** | 날씨·영양·팀 선호·음식점 4축 추천 파이프라인 + NLP 7모듈 + RAG 챗봇 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase13%2614) |
-| **Lemon AID** | 영양제 라벨을 OCR·로컬 LLM으로 구조화하고 KDRIs 기준으로 해석하는 헬스케어 앱 | 팀 · 영양제 분석 파트 | [코드](https://github.com/Lemon-Aid-KDT/Lemon-sin) |
 | **헬창지피티** | 자연어 한 문장을 프로필 분석→식단→운동 루틴→피드백으로 잇는 로컬 LLM 코칭 파이프라인 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase11) |
 | **CAD Vision** | 이미지·텍스트·구조 3채널 멀티모달 RAG로 도면 검색을 1분 이내로 줄인 검색 엔진 | 개인 | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
 
