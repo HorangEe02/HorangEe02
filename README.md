@@ -8,7 +8,7 @@
 
 ### Now building · 헬창지피티 v2
 
-KDT 팀 과제였던 헬창지피티(v1)의 흐름을 이어받아 혼자 다시 설계한 AI 코치입니다. 식단·혈당·근력·걷기·영양제 기록을 보고 답합니다. LangGraph.js로 안전 판정 → 라우터 → 도메인 노드 7개 → 코치를 잇고, 숫자는 원래 앱의 계산 함수가 만들며 모델(LFM3-1.7B, d1-2B)은 PC 안에서만 돌립니다. 안드로이드 앱 + WSL 서버, 앱 화면도 직접 디자인했습니다. (개발 중 · [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/))
+KDT 팀 과제였던 헬창지피티(v1)의 흐름을 이어받아 혼자 다시 설계한 AI 코치입니다. 식단·혈당·근력·걷기·영양제 기록을 보고 답하는 것이 목표이고, 지금은 근력과 걷기 질문에 답합니다. LangGraph.js로 안전 판정 → 라우터 → 도메인 노드(7개 설계, 2개 연결) → 코치를 잇고, 숫자는 원래 앱의 계산 함수가 만들며 모델(LFM3-1.7B, d1-2B)은 PC 안에서만 돌립니다. 안드로이드 앱 + WSL 서버, 앱 화면도 직접 디자인했습니다. (개발 중 · [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/))
 
 <img src="assets/helchanggpt.png" alt="헬창지피티 v2 앱 화면: AI 코치, 홈, 산책" width="720">
 
