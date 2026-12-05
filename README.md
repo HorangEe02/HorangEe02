@@ -2,15 +2,15 @@
 
 챗봇, LLM 애플리케이션, AI 에이전트를 만들고 배포합니다.
 숫자와 안전 판단은 코드와 규칙에 맡기고, LLM에는 이해와 설명을 맡기는 구조를 좋아합니다.
-개인 프로젝트로 식단, 운동, 걷기 앱 세 개를 하나로 묶은 웰니스 AI 에이전트를 만들고 있습니다.
+개인 프로젝트로 팀 과제였던 헬창지피티를 혼자 다시 설계한 v2를 만들고 있습니다.
 
 🔗 **Portfolio** · https://junyeong-portfolio-one.vercel.app
 
-### Now building · 웰니스 AI 에이전트
+### Now building · 헬창지피티 v2
 
-식단·혈당·근력·걷기·영양제 기록을 보고 답하는 AI 코치. LangGraph.js로 안전 판정 → 라우터 → 도메인 노드 7개 → 코치를 잇고, 숫자는 원래 앱의 계산 함수가 만들며 모델(LFM3-1.7B, d1-2B)은 PC 안에서만 돌립니다. 안드로이드 앱 + WSL 서버, 앱 화면도 직접 디자인했습니다. (개발 중 · [상세](https://junyeong-portfolio-one.vercel.app/projects/wellness-agent/))
+KDT 팀 과제였던 헬창지피티(v1)의 흐름을 이어받아 혼자 다시 설계한 AI 코치입니다. 식단·혈당·근력·걷기·영양제 기록을 보고 답합니다. LangGraph.js로 안전 판정 → 라우터 → 도메인 노드 7개 → 코치를 잇고, 숫자는 원래 앱의 계산 함수가 만들며 모델(LFM3-1.7B, d1-2B)은 PC 안에서만 돌립니다. 안드로이드 앱 + WSL 서버, 앱 화면도 직접 디자인했습니다. (개발 중 · [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/))
 
-<img src="assets/wellness-agent.png" alt="웰니스 AI 에이전트 앱 화면: AI 코치, 홈, 산책" width="720">
+<img src="assets/helchanggpt.png" alt="헬창지피티 v2 앱 화면: AI 코치, 홈, 산책" width="720">
 
 ### Experience
 
@@ -21,11 +21,10 @@
 
 | 프로젝트 | 내용 | 역할 | 링크 |
 |---|---|---|---|
-| **웰니스 AI 에이전트** | 앱 세 개를 LangGraph로 묶은 로컬 AI 코치. 숫자는 도구가, 설명은 로컬 LLM이 | 개인 (설계·개발·앱 디자인, 진행 중) | [상세](https://junyeong-portfolio-one.vercel.app/projects/wellness-agent/) |
+| **헬창지피티** | v1 팀 과제(로컬 LLM 4단계 코칭) → v2 개인 재설계(LangGraph.js 로컬 AI 코치) | v1 팀 (KDT 12기) · v2 개인 (진행 중) | [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/) · [v1 코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase11) |
 | **KBO 원정 응원 플래너** | 경기 하나를 고르면 티켓·교통·맛집·숙소·관광을 Gemini Tool Calling 챗봇이 한 번에 구성 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase12) |
 | **AJIN Compliance** 🏆 | 직원 649명의 6개 업무를 한 화면에서 처리하는 온프레미스 제조 AI 통합 콘솔 | 팀장 (Backend·LLM Router·Infra) | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/04_AJIN) · [데모](https://ajin-ai-assistant-frontend.vercel.app/showcase) |
 | **직장인 점심 추천 AI** | 날씨·영양·팀 선호·음식점 4축 추천 파이프라인 + NLP 7모듈 + RAG 챗봇 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase13%2614) |
-| **헬창지피티** | 자연어 한 문장을 프로필 분석→식단→운동 루틴→피드백으로 잇는 로컬 LLM 코칭 파이프라인 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase11) |
 | **CAD Vision** | 이미지·텍스트·구조 3채널 멀티모달 RAG로 도면 검색을 1분 이내로 줄인 검색 엔진 | 개인 | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
 
 ### Awards
@@ -37,7 +36,7 @@
 
 | 분야 | 기술 | 써 본 곳 |
 |---|---|---|
-| **Agent · 오케스트레이션** | `LangGraph` (Python · JS) `LlamaIndex` `Tool Calling` `Multi-Agent` | 웰니스 에이전트 그래프, KBO 플래너 |
+| **Agent · 오케스트레이션** | `LangGraph` (Python · JS) `LlamaIndex` `Tool Calling` `Multi-Agent` | 헬창지피티 v2 그래프, KBO 플래너 |
 | **LLM 런타임 · 모델** | `Ollama` `LM Studio` `llama.cpp` `Gemini API` `Vertex AI` · `Gemma 4` `Qwen 3.5` `EXAONE` `LFM3` `d1-2B` | 로컬 LLM 서빙, 클라우드↔로컬 모델 전환, 용도별 모델 비교·선택 |
 | **RAG · 검색** | `ChromaDB` `pgvector` `FAISS` `BM25` 하이브리드 검색 · `bge-m3` `E5` `sentence-transformers` | 근거 문서 기반 답변, 멀티모달 도면 검색, 운동·영양 검색 |
 | **평가 · 안전** | 평가 문항 세트와 실행기, 규칙 + 판정 모델 가드, 구조화 출력(JSON 스키마) 검증 | 위기 신호 판정, 금지 답변 점검, 실패 사례 반복 수정 |
