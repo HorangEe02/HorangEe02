@@ -16,7 +16,7 @@ v6에서는 라이선스를 따져 모델을 다시 골랐습니다. AGPL인 YOL
 
 <img src="assets/cad-vision-dashboard.png" alt="CAD Vision 새 대시보드 디자인 샘플: 현황, 도면 탐색기, 분류 분포, 미리보기 (값은 예시)" width="820">
 
-v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는 v5.6입니다. [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
+v6 모델 교체는 공개 저장소 main에 올렸고, 새 대시보드는 아직 로컬 브랜치에 있습니다. [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
 
 ### Experience
 
@@ -54,4 +54,10 @@ v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는
 
 ### Background
 
-계명대학교 통계학과 · KDT 12기 수료 · ADsP · SAS Base Programming · Google AI Essentials
+| 기간 | 내용 | 기관 |
+|---|---|---|
+| 2025.12 ~ 2026.06 | K-Digital Training AI·빅데이터 전문가 양성과정 12기 수료 (976시간) | 경북대학교 데이터융복합연구원 |
+| 2020.03 ~ 2026.02 | 통계학과 졸업 | 계명대학교 |
+| 2025.06 ~ 2025.08 | Google AI Essentials 수료 (구글코리아·고용노동부 AI 스킬링 프로그램) | Google · Coursera |
+| 2025.06 | ADsP 데이터분석 준전문가 취득 | 한국데이터산업진흥원 |
+| 2024.07 | SAS Certified Specialist: Base Programming Using SAS 9.4 취득 | SAS Institute |
