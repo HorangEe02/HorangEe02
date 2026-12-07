@@ -2,7 +2,7 @@
 
 챗봇, LLM 애플리케이션, AI 에이전트를 만들고 배포합니다.
 숫자와 안전 판단은 코드와 규칙에 맡기고, LLM에는 이해와 설명을 맡기는 구조를 좋아합니다.
-지금은 도면 검색 엔진 CAD Vision을 v6로 올리고 있습니다. 모델을 다시 골랐고, 새로 디자인한 대시보드를 코드에 옮기는 중입니다.
+지금은 도면 검색 엔진 CAD Vision을 v6로 올리고 있습니다. 모델을 다시 골랐고, 새로 디자인한 대시보드도 코드로 옮겼습니다.
 
 🔗 **Portfolio** · https://junyeong-portfolio-one.vercel.app
 
@@ -12,11 +12,11 @@
 
 v6에서는 라이선스를 따져 모델을 다시 골랐습니다. AGPL인 YOLO를 빼고 영역 탐지는 D-FINE S(Apache-2.0)로, 분류는 이미지 임베딩 위 선형 헤드로 바꿨습니다. 탐지기·텍스트 모델·구조 인코더는 기준선을 먼저 재고 채택 규칙을 적어 둔 뒤 정했습니다. DINOv3로 바꾸려던 이미지 인코더는 측정에서 OpenCLIP을 넘지 못해 그대로 뒀습니다. 수치는 합성 도면과 특허 글에서 잰 것이고 실제 도면으로는 아직 재지 못했습니다. 라이선스를 확인하지 못한 항목도 문서에 남겨 두었습니다.
 
-대시보드는 여섯 화면(대시보드·등록·검색·분석·뷰어·도구)을 새로 디자인했고 코드에 옮기는 중입니다. 아래 그림은 디자인 샘플이고 값은 예시입니다.
+대시보드는 여섯 화면(대시보드·등록·검색·분석·뷰어·도구)을 새로 디자인해 코드로 옮겼습니다. 아래 그림은 디자인 샘플이고 값은 예시입니다.
 
 <img src="assets/cad-vision-dashboard.png" alt="CAD Vision 새 대시보드 디자인 샘플: 현황, 도면 탐색기, 분류 분포, 미리보기 (값은 예시)" width="820">
 
-v6 모델 교체는 공개 저장소 main에 올렸고, 새 대시보드는 아직 로컬 브랜치에 있습니다. [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
+v6 모델 교체와 새 대시보드는 공개 저장소 main에 올렸습니다. [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
 
 ### Experience
 
