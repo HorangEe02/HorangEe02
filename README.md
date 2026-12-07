@@ -16,7 +16,7 @@ v6에서는 라이선스를 따져 모델을 다시 골랐습니다. AGPL인 YOL
 
 <img src="assets/cad-vision-dashboard.png" alt="CAD Vision 새 대시보드 디자인 샘플: 현황, 도면 탐색기, 분류 분포, 미리보기 (값은 예시)" width="820">
 
-v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는 v5.6입니다. [v5.6 상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
+v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는 v5.6입니다. [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
 
 ### Experience
 
@@ -26,7 +26,7 @@ v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는
 
 | 프로젝트 | 내용 | 역할 | 링크 |
 |---|---|---|---|
-| **CAD Vision** | 이미지·텍스트·구조 3채널로 산업 도면을 찾는 멀티모달 검색 엔진. v6에서 모델을 다시 고르고 대시보드를 새로 디자인 | 개인 (v6 진행 중) | [v5.6 상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
+| **CAD Vision** | 이미지·텍스트·구조 3채널로 산업 도면을 찾는 멀티모달 검색 엔진. v6에서 모델을 다시 고르고 대시보드를 새로 디자인 | 개인 (v6 진행 중) | [상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
 | **헬창지피티** | v1 팀 과제(로컬 LLM 4단계 코칭) → v2 개인 재설계(LangGraph.js 로컬 AI 코치) | v1 팀 (KDT 12기) · v2 개인 (진행 중) | [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/) · [v1 코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase11) |
 | **KBO 원정 응원 플래너** | 경기 하나를 고르면 티켓·교통·맛집·숙소·관광을 Gemini Tool Calling 챗봇이 한 번에 구성 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase12) |
 | **AJIN Compliance** 🏆 | 직원 649명의 6개 업무를 한 화면에서 처리하는 온프레미스 제조 AI 통합 콘솔 | 팀장 (Backend·LLM Router·Infra) | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/04_AJIN) · [데모](https://ajin-ai-assistant-frontend.vercel.app/showcase) |
