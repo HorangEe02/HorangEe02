@@ -2,30 +2,35 @@
 
 챗봇, LLM 애플리케이션, AI 에이전트를 만들고 배포합니다.
 숫자와 안전 판단은 코드와 규칙에 맡기고, LLM에는 이해와 설명을 맡기는 구조를 좋아합니다.
-개인 프로젝트로 팀 과제였던 헬창지피티를 혼자 다시 설계한 v2를 만들고 있습니다.
+지금은 도면 검색 엔진 CAD Vision을 v6로 올리고 있습니다. 모델을 다시 골랐고, 새로 디자인한 대시보드를 코드에 옮기는 중입니다.
 
 🔗 **Portfolio** · https://junyeong-portfolio-one.vercel.app
 
-### Now building · 헬창지피티 v2
+### Now building · CAD Vision v6
 
-KDT 팀 과제였던 헬창지피티(v1)의 흐름을 이어받아 혼자 다시 설계한 AI 코치입니다. 식단·혈당·근력·걷기·영양제 기록을 보고 답하는 것이 목표이고, 지금은 근력과 걷기 질문에 답합니다. LangGraph.js로 안전 판정 → 라우터 → 도메인 노드(7개 설계, 2개 연결) → 코치를 잇고, 숫자는 원래 앱의 계산 함수가 만들며 모델(LFM3-1.7B, d1-2B)은 PC 안에서만 돌립니다. 안드로이드 앱 + WSL 서버, 앱 화면도 직접 디자인했습니다. (개발 중 · [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/))
+부품명이나 이미지, 도면 파일로 산업 도면을 찾는 검색 엔진입니다. 이미지·텍스트·구조 세 채널의 점수를 합쳐 순위를 매기고(OpenCLIP, arctic-embed와 리랭커, DXF 그래프의 GIN), FastAPI와 Next.js로 묶었습니다.
 
-<img src="assets/helchanggpt.png" alt="헬창지피티 v2 앱 화면: AI 코치, 홈, 산책" width="720">
+v6에서는 라이선스를 따져 모델을 다시 골랐습니다. AGPL인 YOLO를 빼고 영역 탐지는 D-FINE S(Apache-2.0)로, 분류는 이미지 임베딩 위 선형 헤드로 바꿨습니다. 탐지기·텍스트 모델·구조 인코더는 기준선을 먼저 재고 채택 규칙을 적어 둔 뒤 정했습니다. DINOv3로 바꾸려던 이미지 인코더는 측정에서 OpenCLIP을 넘지 못해 그대로 뒀습니다. 수치는 합성 도면과 특허 글에서 잰 것이고 실제 도면으로는 아직 재지 못했습니다. 라이선스를 확인하지 못한 항목도 문서에 남겨 두었습니다.
+
+대시보드는 여섯 화면(대시보드·등록·검색·분석·뷰어·도구)을 새로 디자인했고 코드에 옮기는 중입니다. 아래 그림은 디자인 샘플이고 값은 예시입니다.
+
+<img src="assets/cad-vision-dashboard.png" alt="CAD Vision 새 대시보드 디자인 샘플: 현황, 도면 탐색기, 분류 분포, 미리보기 (값은 예시)" width="820">
+
+v6와 새 대시보드는 아직 로컬 브랜치에 있고, 공개 저장소는 v5.6입니다. [v5.6 상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD)
 
 ### Experience
 
-- **레몬헬스케어 · AI Agent 파트** (2026.08 ~ 재직 중, 수습 계약직): 건강의신 앱에 들어갈 AI 건강상담 챗봇 개발. 위기 신호는 규칙이 먼저 판단하고, 숫자는 코드가 계산하고, LLM은 문장만 쓰는 구조를 설계했습니다. 회사 업무라 코드와 화면은 공개하지 않습니다.
 - **주주팩토리 · 대표 (개인사업자)** (2022.08 ~ 2025.08): 경산 대추 디저트 ‘대추 마들렌’을 기획하고 판매한 1인 식품 창업. 소비자 인식 설문과 SNS 반응 데이터로 제품 방향과 홍보 메시지를 정했고, 이 경험이 데이터 분석과 AI 공부로 이어졌습니다.
 
 ### Projects
 
 | 프로젝트 | 내용 | 역할 | 링크 |
 |---|---|---|---|
+| **CAD Vision** | 이미지·텍스트·구조 3채널로 산업 도면을 찾는 멀티모달 검색 엔진. v6에서 모델을 다시 고르고 대시보드를 새로 디자인 | 개인 (v6 진행 중) | [v5.6 상세](https://junyeong-portfolio-one.vercel.app/projects/cad-vision/) · [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
 | **헬창지피티** | v1 팀 과제(로컬 LLM 4단계 코칭) → v2 개인 재설계(LangGraph.js 로컬 AI 코치) | v1 팀 (KDT 12기) · v2 개인 (진행 중) | [상세](https://junyeong-portfolio-one.vercel.app/projects/helchanggpt/) · [v1 코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase11) |
 | **KBO 원정 응원 플래너** | 경기 하나를 고르면 티켓·교통·맛집·숙소·관광을 Gemini Tool Calling 챗봇이 한 번에 구성 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase12) |
 | **AJIN Compliance** 🏆 | 직원 649명의 6개 업무를 한 화면에서 처리하는 온프레미스 제조 AI 통합 콘솔 | 팀장 (Backend·LLM Router·Infra) | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/04_AJIN) · [데모](https://ajin-ai-assistant-frontend.vercel.app/showcase) |
 | **직장인 점심 추천 AI** | 날씨·영양·팀 선호·음식점 4축 추천 파이프라인 + NLP 7모듈 + RAG 챗봇 | 팀 (KDT 12기) | [코드](https://github.com/HorangEe02/KNU_KDT_12th/tree/main/Phase13%2614) |
-| **CAD Vision** | 이미지·텍스트·구조 3채널 멀티모달 RAG로 도면 검색을 1분 이내로 줄인 검색 엔진 | 개인 | [코드](https://github.com/HorangEe02/Project_yeong/tree/main/01_CAD) |
 
 ### Awards
 
